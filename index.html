@@ -1,0 +1,1162 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Irna & Jani</title>
+        <link
+            rel="apple-touch-icon"
+            sizes="180x180"
+            href="https://rustiandi.github.io/favicon-assets/apple-touch-icon.png"
+        />
+        <link
+            rel="icon"
+            type="image/png"
+            sizes="32x32"
+            href="https://rustiandi.github.io/favicon-assets/favicon-32x32.png"
+        />
+        <link
+            rel="icon"
+            type="image/png"
+            sizes="16x16"
+            href="https://rustiandi.github.io/favicon-assets/favicon-16x16.png"
+        />
+        <link
+            rel="manifest"
+            href="https://rustiandi.github.io/favicon-assets/site.webmanifest"
+        />
+        <link
+            rel="mask-icon"
+            href="https://rustiandi.github.io/favicon-assets/safari-pinned-tab.svg"
+            color="#5bbad5"
+        />
+        <meta name="msapplication-TileColor" content="#e5cace" />
+        <meta name="theme-color" content="#ffffff" />
+        <link
+            href="https://unpkg.com/aos@2.3.1/dist/aos.css"
+            rel="stylesheet"
+        />
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/lightgallery/2.7.2/css/lightgallery.min.css"
+        />
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/lightgallery/2.7.2/css/lg-zoom.min.css"
+        />
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/justifiedGallery/3.8.1/css/justifiedGallery.min.css"
+        />
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/lightgallery/2.7.2/css/lg-thumbnail.min.css"
+        />
+        <link
+            rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css"
+        />
+
+        <link rel="stylesheet" href="assets/css/style.css" />
+        <link
+            rel="stylesheet"
+            href="https://cdn.jsdelivr.net/gh/rustiandi/notification/css/notification.css"
+        />
+    </head>
+
+    <body>
+        <section class="top-cover">
+            <div class="inner">
+                <div>
+                    <p>Dear,</p>
+                    <h2>Nama Tamu Undangan</h2>
+                    <p>You Are Invited!</p>
+                </div>
+                <div class="mb-5">
+                    <p class="mb-2">The Wedding Celebration of</p>
+                    <h1>Irna & Jani</h1>
+                    <div class="d-grid px-5 mt-3">
+                        <button
+                            class="btn btn-light"
+                            onclick="startTheJourney()"
+                        >
+                            <i class="bi bi-envelope-open-heart"></i>
+                            Open Invitation
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <audio id="myAudio" loop>
+            <source src="assets/musik/musik.mp3" type="audio/mpeg" />
+        </audio>
+        <section class="primary-pane"></section>
+        <section class="secondary-pane">
+            <section id="header">
+                <div
+                    class="header-inner d-flex flex-column justify-content-end"
+                >
+                    <div class="container">
+                        <div class="header-title">
+                            <p>The Wedding of</p>
+                            <h1>Irna & Jani</h1>
+                            <p>22.06.2024</p>
+                        </div>
+                        <div class="countdown">
+                            <div class="d-flex flex-row justify-content-around">
+                                <div class="box-countdown">
+                                    <p class="value">
+                                        <span id="days">00</span>
+                                    </p>
+                                    <p class="label">Day</p>
+                                </div>
+                                <div class="box-countdown">
+                                    <p class="value">
+                                        <span id="hours">00</span>
+                                    </p>
+                                    <p class="label">Hrs</p>
+                                </div>
+                                <div class="box-countdown">
+                                    <p class="value">
+                                        <span id="minutes">00</span>
+                                    </p>
+                                    <p class="label">Min</p>
+                                </div>
+                                <div class="box-countdown">
+                                    <p class="value">
+                                        <span id="seconds">00</span>
+                                    </p>
+                                    <p class="label">Sec</p>
+                                </div>
+                            </div>
+                        </div>
+                        <p>
+                            "Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia
+                            menciptakan pasangan-pasangan untukmu dari jenismu
+                            sendiri, agar kamu cenderung dan merasa tenteram
+                            kepadanya, dan Dia menjadikan di antaramu rasa kasih
+                            dan sayang."
+                            <br />
+                            <br />
+                            Q.S. Ar- Rum : 21
+                        </p>
+                    </div>
+                </div>
+                <div class="swiper defaultSwiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <img src="assets/img/header1.jpg" />
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="assets/img/header2.jpg" />
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="assets/img/header3.jpg" />
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section id="about">
+                <div class="container text-center mb-4">
+                    <h2 data-aos="zoom-in">OUR</h2>
+                    <h1 data-aos="zoom-in">WEDDING</h1>
+                    <p data-aos="fade-up">
+                        Tanpa mengurangi rasa hormat, kami bermaksud mengundang
+                        Bapak/Ibu/Saudara/I untuk menghadiri acara Pernikahan
+                        kami
+                    </p>
+                </div>
+                <div class="swiper freemodeSwiper" data-aos="fade-left">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <img src="assets/img/about-1.png" />
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="assets/img/about-2.png" />
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="assets/img/about-3.png" />
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="assets/img/about-4.png" />
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="assets/img/about-5.png" />
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="assets/img/about-6.png" />
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="assets/img/about-7.png" />
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="assets/img/about-8.png" />
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section id="couple">
+                <div class="bride">
+                    <div class="d-flex">
+                        <div
+                            class="text-bride text-center px-2 align-self-center"
+                        >
+                            <h1 data-aos="fade-up">Irna</h1>
+                            <h2 data-aos="fade-up">Irna Nadya S.M</h2>
+                            <p data-aos="fade-up">
+                                Putri dari Bapak Nama Bapak & Ibu Nama Ibu
+                            </p>
+                            <a href="#" class="btn btn-link" data-aos="fade-up">
+                                <i class="bi bi-instagram"></i>
+                            </a>
+                        </div>
+                        <div class="img-bride">
+                            <h2
+                                id="textBride"
+                                class="text-thebride"
+                                data-aos="zoom-in"
+                                data-aos-delay="2000"
+                            >
+                                THE BRIDE
+                            </h2>
+                            <div
+                                class="swiper slidesSwiper"
+                                data-aos="fade-left"
+                            >
+                                <div class="swiper-wrapper">
+                                    <div class="swiper-slide">
+                                        <img src="assets/img/bride1.jpg" />
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <img src="assets/img/bride2.jpg" />
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <img src="assets/img/bride3.jpg" />
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="pt-3 pb-2 text-center bg-primary mb-4">
+                    <h3>Dengan</h3>
+                </div>
+                <div class="groom">
+                    <div class="d-flex">
+                        <div class="img-bride">
+                            <h2
+                                id="textGroom"
+                                class="text-groom"
+                                data-aos="zoom-in"
+                                data-aos-delay="2000"
+                            >
+                                THE GROOM
+                            </h2>
+                            <div
+                                class="swiper slidesSwiper"
+                                data-aos="fade-right"
+                            >
+                                <div class="swiper-wrapper">
+                                    <div class="swiper-slide">
+                                        <img src="assets/img/groom1.jpg" />
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <img src="assets/img/groom2.jpg" />
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <img src="assets/img/groom3.jpg" />
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div
+                            class="text-bride text-center px-2 align-self-center"
+                        >
+                            <h1 data-aos="fade-up">Jani</h1>
+                            <h2 data-aos="fade-up">Jani Muhamad Ramdhan S.M</h2>
+                            <p data-aos="fade-up">
+                                Putra dari Bapak Nama Bapak & Ibu Nama Ibu
+                            </p>
+                            <a href="#" class="btn btn-link" data-aos="fade-up">
+                                <i class="bi bi-instagram"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section id="weddingDate">
+                <div class="container">
+                    <div class="divi-title mb-3">
+                        <div class="divi-title-header">WEDDING</div>
+                        <div class="divi-title-body-white d-flex flex-row">
+                            <h1 data-aos="zoom-in">Wedding</h1>
+                            <h2 data-aos="zoom-in">Event</h2>
+                        </div>
+                    </div>
+                    <div class="card bt mb-4">
+                        <div class="card-body">
+                            <div data-aos="zoom-in">
+                                <svg
+                                    class="svg-logo"
+                                    version="1.1"
+                                    xmlns="http://www.w3.org/2000/svg"
+                                    xmlns:xlink="http://www.w3.org/1999/xlink"
+                                    x="0px"
+                                    y="0px"
+                                    viewBox="0 0 841.9 841.9"
+                                    xml:space="preserve"
+                                >
+                                    <g>
+                                        <g>
+                                            <g>
+                                                <path
+                                                    class="st0"
+                                                    d="M448.2,353.9c47.3,44.4,73.4,103.9,73.4,173.6c0,134.4-109.6,243.3-244.7,243.3S32.1,662,32.1,527.6
+				s109.6-243.3,244.7-243.3c47.3,0,91.4,13.3,128.8,36.4"
+                                                    style="
+                                                        stroke-dasharray: 1480,
+                                                            1482;
+                                                        stroke-dashoffset: 0;
+                                                    "
+                                                ></path>
+                                                <path
+                                                    class="st0"
+                                                    d="M385.8,688.3c-31.1,20.9-68.6,33.1-109,33.1c-107.7,0-194.9-86.8-194.9-193.8s87.3-193.8,194.9-193.8
+				c33.6,0,59.4,5.4,87,20.3"
+                                                    style="
+                                                        stroke-dasharray: 817,
+                                                            819;
+                                                        stroke-dashoffset: 0;
+                                                    "
+                                                ></path>
+                                                <path
+                                                    class="st0"
+                                                    d="M408.5,384.7c42.4,35.5,63.3,83.5,63.3,142.9c0,66.9-34.1,125.9-85.9,160.7"
+                                                    style="
+                                                        stroke-dasharray: 352,
+                                                            354;
+                                                        stroke-dashoffset: 0;
+                                                    "
+                                                ></path>
+                                                <path
+                                                    class="st0"
+                                                    d="M277.5,282.8L320.9,208.1L234.1,208.1Z"
+                                                    style="
+                                                        stroke-dasharray: 260,
+                                                            262;
+                                                        stroke-dashoffset: 0;
+                                                    "
+                                                ></path>
+                                            </g>
+                                            <g>
+                                                <path
+                                                    class="st0"
+                                                    d="M378.3,688.5c-95.6-95-95.6-249.1,0-344.1s250.5-95,346.1,0s95.6,249.1,0,344.1
+				c-80.8,80.3-204.1,92.8-298,37.2"
+                                                    style="
+                                                        stroke-dasharray: 1473,
+                                                            1475;
+                                                        stroke-dashoffset: 0;
+                                                    "
+                                                ></path>
+                                                <path
+                                                    class="st0"
+                                                    d="M426.4,725.7"
+                                                    style="
+                                                        stroke-dasharray: 0, 2;
+                                                        stroke-dashoffset: 0;
+                                                    "
+                                                ></path>
+                                                <path
+                                                    class="st0"
+                                                    d="M419.7,659.4c-2.1-1.9-4.2-3.9-6.2-5.9c-76.1-75.7-76.1-198.4,0-274.1c76.1-75.7,199.6-75.7,275.7,0
+				c76.1,75.7,76.1,198.4,0,274.1c-61.9,61.5-154.9,73-228.5,34.6"
+                                                    style="
+                                                        stroke-dasharray: 1172,
+                                                            1174;
+                                                        stroke-dashoffset: 0;
+                                                    "
+                                                ></path>
+                                                <path
+                                                    class="st0"
+                                                    d="M726,343.8L809.8,321.5L748.4,260.5Z"
+                                                    style="
+                                                        stroke-dasharray: 260,
+                                                            262;
+                                                        stroke-dashoffset: 0;
+                                                    "
+                                                ></path>
+                                            </g>
+                                        </g>
+                                        <g>
+                                            <g>
+                                                <path
+                                                    class="st0"
+                                                    d="M495.8,282.9c5.5-5.5,9.9-12.1,12.9-19.4L568.1,118"
+                                                    style="
+                                                        stroke-dasharray: 181,
+                                                            183;
+                                                        stroke-dashoffset: 0;
+                                                    "
+                                                ></path>
+                                                <path
+                                                    class="st0"
+                                                    d="M514.7,254.9c0,0,34.1-63.8,109.7-43.6C624.4,211.4,582.2,274.1,514.7,254.9z"
+                                                    style="
+                                                        stroke-dasharray: 254,
+                                                            256;
+                                                        stroke-dashoffset: 0;
+                                                    "
+                                                ></path>
+                                                <path
+                                                    class="st0"
+                                                    d="M565.3,123.8c0,0,29.9-65.8,106.7-50.5C671.9,73.3,633.9,138.7,565.3,123.8z"
+                                                    style="
+                                                        stroke-dasharray: 254,
+                                                            256;
+                                                        stroke-dashoffset: 0;
+                                                    "
+                                                ></path>
+                                                <path
+                                                    class="st0"
+                                                    d="M528.3,201.6c0,0-68.6-23.8-59.9-101.2C468.4,100.4,537.2,132.4,528.3,201.6z"
+                                                    style="
+                                                        stroke-dasharray: 253,
+                                                            255;
+                                                        stroke-dashoffset: 0;
+                                                    "
+                                                ></path>
+                                            </g>
+                                        </g>
+                                        <g>
+                                            <g>
+                                                <path
+                                                    class="st0"
+                                                    d="M264.1,709.3c-0.4-7.8-2.3-15.5-5.7-22.6l-67.8-141.8"
+                                                    style="
+                                                        stroke-dasharray: 181,
+                                                            183;
+                                                        stroke-dashoffset: 0;
+                                                    "
+                                                ></path>
+                                                <path
+                                                    class="st0"
+                                                    d="M256.1,676.4c0,0-24.3-68.2,41.5-110.5C297.6,565.9,315.7,639.4,256.1,676.4z"
+                                                    style="
+                                                        stroke-dasharray: 254,
+                                                            256;
+                                                        stroke-dashoffset: 0;
+                                                    "
+                                                ></path>
+                                                <path
+                                                    class="st0"
+                                                    d="M193,550.8c0,0-28.6-66.4,34.4-112.9C227.4,437.9,250.1,510.1,193,550.8z"
+                                                    style="
+                                                        stroke-dasharray: 254,
+                                                            256;
+                                                        stroke-dashoffset: 0;
+                                                    "
+                                                ></path>
+                                                <path
+                                                    class="st0"
+                                                    d="M225.8,630.5c0,0-63.8,34.7-115.2-23.7C110.5,606.8,180.5,577.4,225.8,630.5z"
+                                                    style="
+                                                        stroke-dasharray: 253,
+                                                            255;
+                                                        stroke-dashoffset: 0;
+                                                    "
+                                                ></path>
+                                            </g>
+                                        </g>
+                                    </g>
+                                </svg>
+                            </div>
+                            <div class="divi-title mb-4" data-aos="zoom-in">
+                                <div class="divi-title-header">AKAD</div>
+                                <div class="divi-title-body d-flex flex-row">
+                                    <h1>Akad</h1>
+                                    <h2>Nikah</h2>
+                                </div>
+                            </div>
+                            <div class="text-box">
+                                <h4 class="mb-3" data-aos="fade-up">
+                                    Sabtu , 22 Juni 2024
+                                </h4>
+                                <p class="mb-3" data-aos="fade-up">
+                                    08:00 – 10:00 WIB
+                                </p>
+                                <h3 data-aos="fade-up">Gedung Andromeda</h3>
+                                <p class="mb-4" data-aos="fade-up">
+                                    Jl. Terusan Kopo-Soreang, Sulaiman, Kec.
+                                    Margahayu, Kabupaten Bandung, Jawa Barat
+                                </p>
+                                <a
+                                    href="#"
+                                    class="btn btn-primary btn-sm"
+                                    data-aos="fade-up"
+                                >
+                                    <i class="bi bi-pin-map"></i>
+                                    Google Maps
+                                </a>
+                            </div>
+                        </div>
+                        <div class="card-footer mbm">
+                            <span data-aos="zoom-in">Irna & Jani</span>
+                        </div>
+                    </div>
+                    <div class="card bm">
+                        <div class="card-footer mtm">
+                            <span data-aos="zoom-in">Irna & Jani</span>
+                        </div>
+                        <div class="card-body">
+                            <div data-aos="zoom-in">
+                                <svg
+                                    class="svg-logo"
+                                    version="1.1"
+                                    xmlns="http://www.w3.org/2000/svg"
+                                    xmlns:xlink="http://www.w3.org/1999/xlink"
+                                    x="0px"
+                                    y="0px"
+                                    viewBox="0 0 841.9 841.9"
+                                    xml:space="preserve"
+                                >
+                                    <g>
+                                        <g>
+                                            <path
+                                                class="st0"
+                                                d="M332.1,38.6c-0.4-0.2-1-0.5-1.3-0.7c-18-11.2-39.3-14.5-59.9-9.6c-1.5,0.4-3.1,1-4.5,1.5
+			c-18.3,5.5-33.9,17-44.3,33.7c-8.2,13.3-12.2,28.2-12,43.4c0.2,5.7,0.8,11.5,2,17.1c5,20.5,17.6,38.1,35.7,49.2
+			c10,6.1,20.8,9.9,31.9,11.1c0.5,0.2,1.2,0.1,1.7,0.2c2.1,0.2,4.5,0,6.7-0.7c10.2-3,16.1-13.6,13.2-23.9
+			c-2.2-7.7-8.7-12.9-15.9-13.9c-0.3-0.1-0.5,0-0.6,0c-16.6-1.9-31-14-35.1-31.1c-1.6-6.8-1.3-13.4,0.3-19.7
+			c3.4-13.2,13.4-24.2,27.2-28.7l2.8-0.8c11.1-2.7,22.3-0.5,31.4,5.2c4.6,3,10,3.7,15.4,2.1c11-3.2,16-14.6,13.2-24.2
+			C338.6,45,336.1,41.3,332.1,38.6z"
+                                                style="
+                                                    stroke-dasharray: 553, 555;
+                                                    stroke-dashoffset: 0;
+                                                "
+                                            ></path>
+                                        </g>
+                                        <g>
+                                            <path
+                                                class="st0"
+                                                d="M625.3,38.6c-0.4-0.2-1-0.5-1.3-0.7c-18-11.2-39.3-14.5-59.9-9.6c-1.5,0.4-3.1,1-4.5,1.5
+			c-18.3,5.5-33.9,17-44.3,33.7c-8.2,13.3-12.2,28.2-12,43.4c0.2,5.7,0.8,11.5,2,17.1c5,20.5,17.6,38.1,35.7,49.2
+			c10,6.1,20.8,9.9,31.9,11.1c0.5,0.2,1.2,0.1,1.7,0.2c2.1,0.2,4.5,0,6.7-0.7c10.2-3,16.1-13.6,13.2-23.9
+			c-2.2-7.7-8.7-12.9-15.9-13.9c-0.3-0.1-0.5,0-0.6,0c-16.6-1.9-31-14-35.1-31.1c-1.6-6.8-1.3-13.4,0.3-19.7
+			c3.4-13.2,13.4-24.2,27.2-28.7l2.8-0.8c11.1-2.7,22.3-0.5,31.4,5.2c4.6,3,10,3.7,15.4,2.1c11-3.2,16-14.6,13.2-24.2
+			C631.8,45,629.3,41.3,625.3,38.6z"
+                                                style="
+                                                    stroke-dasharray: 553, 555;
+                                                    stroke-dashoffset: 0;
+                                                "
+                                            ></path>
+                                        </g>
+                                        <path
+                                            class="st0"
+                                            d="M579.3,111h76.8c9.6,0,17.4,7.8,17.4,17.4v576.1c0,9.6-7.8,17.4-17.4,17.4H77.3c-9.6,0-17.4-7.8-17.4-17.4
+		V128.4c0-9.6,7.8-17.4,17.4-17.4h106.6"
+                                            style="
+                                                stroke-dasharray: 2024, 2026;
+                                                stroke-dashoffset: 0;
+                                            "
+                                        ></path>
+                                        <path
+                                            class="st0"
+                                            d="M288.6,111L475.5,111"
+                                            style="
+                                                stroke-dasharray: 187, 189;
+                                                stroke-dashoffset: 0;
+                                            "
+                                        ></path>
+                                        <path
+                                            class="st0"
+                                            d="M657.7,111.1L657.7,111.1l0.3,0c9.7-0.9,18,6.2,18.9,15.9l48.9,574c0.8,9.7-6.3,18-15.9,18.9l-538.3,45.9
+		l-38.3,3.2c-9.7,0.8-18.1-6.3-18.9-15.9l-2.7-31.2"
+                                            style="
+                                                stroke-dasharray: 1269, 1271;
+                                                stroke-dashoffset: 0;
+                                            "
+                                        ></path>
+                                        <path
+                                            class="st0"
+                                            d="M171.7,765.8l6.5,35.6c1.7,9.6,10.8,15.8,20.3,14.1l569.2-104.7c9.4-1.7,15.8-10.8,14-20.3L677.6,123.9
+		c-1.7-9.4-10.8-15.7-20.3-14l-5.8,1.1l0-0.1"
+                                            style="
+                                                stroke-dasharray: 1280, 1282;
+                                                stroke-dashoffset: 0;
+                                            "
+                                        ></path>
+                                        <path
+                                            class="st0"
+                                            d="M59.9,238L489.3,238"
+                                            style="
+                                                stroke-dasharray: 430, 432;
+                                                stroke-dashoffset: 0;
+                                            "
+                                        ></path>
+                                        <path
+                                            class="st0"
+                                            d="M586,238L673.5,238"
+                                            style="
+                                                stroke-dasharray: 88, 90;
+                                                stroke-dashoffset: 0;
+                                            "
+                                        ></path>
+                                        <path
+                                            class="st0"
+                                            d="M364.5,641.2l148.9-140.9l-1.8,0c17.7-18.9,28.7-44.1,28.7-72c0-58.3-47.3-105.6-105.6-105.6
+		c-26,0-49.5,9.7-67.9,25.3c-18.4-15.6-41.9-25.3-67.9-25.3c-58.3,0-105.6,47.3-105.6,105.6c0,24.2,8.5,46.3,22.2,64.1l0,0
+		L364.5,641.2"
+                                            style="
+                                                stroke-dasharray: 1046, 1048;
+                                                stroke-dashoffset: 0;
+                                            "
+                                        ></path>
+                                    </g>
+                                </svg>
+                            </div>
+                            <div class="divi-title mb-4" data-aos="zoom-in">
+                                <div class="divi-title-header">RESEPSI</div>
+                                <div class="divi-title-body d-flex flex-row">
+                                    <h1>Resepsi</h1>
+                                    <h2>Pernikahan</h2>
+                                </div>
+                            </div>
+                            <div class="text-box">
+                                <h4 class="mb-3" data-aos="fade-up">
+                                    Sabtu , 22 Juni 2024
+                                </h4>
+                                <p class="mb-3" data-aos="fade-up">
+                                    11.00 - 14.00
+                                </p>
+                                <h3 data-aos="fade-up">Gedung Andromeda</h3>
+                                <p class="mb-4" data-aos="fade-up">
+                                    Jl. Terusan Kopo-Soreang, Sulaiman, Kec.
+                                    Margahayu, Kabupaten Bandung, Jawa Barat
+                                </p>
+                                <a
+                                    href="#"
+                                    class="btn btn-primary btn-sm"
+                                    data-aos="fade-up"
+                                >
+                                    <i class="bi bi-pin-map"></i>
+                                    Google Maps
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section id="rsvp">
+                <div class="container">
+                    <div class="divi-title" data-aos="zoom-in">
+                        <div class="divi-title-header">RSVP</div>
+                        <div class="divi-title-body d-flex flex-row">
+                            <h1>Konfirmasi</h1>
+                            <h2>Kehadiran</h2>
+                        </div>
+                    </div>
+                    <div id="formRsvp" class="rsvp-item">
+                        <p data-aos="fade-up">
+                            Kami tidak sabar menunggu hari pernikahan kami
+                            bersama Bapak/Ibu/Saudara/i, mohon konfirmasi
+                            kehadiran Bapak/Ibu/Saudara/i. Terima kasih.
+                        </p>
+                        <form class="form-rsvp mt-4" data-aos="fade-up">
+                            <div class="form-notif mb-3">
+                                <input
+                                    type="text"
+                                    class="form-control"
+                                    id="nameGuest"
+                                    placeholder="Nama Lengkap"
+                                />
+                            </div>
+                            <div class="form-notif mb-3">
+                                <input
+                                    type="text"
+                                    class="form-control"
+                                    id="addressGuest"
+                                    placeholder="Alamat"
+                                />
+                            </div>
+                            <div class="form-notif mb-3">
+                                <select
+                                    class="form-select"
+                                    id="selectRsvp"
+                                    name="select_rsvp"
+                                    onchange="konfirmRsvp(this.value)"
+                                >
+                                    <option selected disabled value="">
+                                        Kehadiran?
+                                    </option>
+                                    <option value="Konfirmasi">
+                                        Ya, Saya akan hadir
+                                    </option>
+                                    <option value="Tidak">
+                                        Maaf tidak bisa
+                                    </option>
+                                </select>
+                            </div>
+                            <div
+                                class="group-spiner text-center mb-3 display-hide"
+                            >
+                                <label class="mb-1 label-spinner">
+                                    Jumlah tamu yang datang termasuk kamu?
+                                </label>
+                                <div class="input-group form-spinner">
+                                    <button
+                                        class="btn btn-outline-primary btn-decrement"
+                                        type="button"
+                                    >
+                                        -
+                                    </button>
+                                    <input
+                                        type="text"
+                                        class="form-control text-center"
+                                        data-type="number"
+                                        step="1"
+                                        max="99"
+                                        min="1"
+                                        value="1"
+                                        readonly="readonly"
+                                        id="spinner1"
+                                    />
+                                    <button
+                                        class="btn btn-outline-primary btn-increment"
+                                        type="button"
+                                    >
+                                        +
+                                    </button>
+                                </div>
+                            </div>
+                            <input
+                                type="hidden"
+                                id="idGuest"
+                                name="id_guest"
+                                value="<?= $guest_id; ?>"
+                            />
+                            <div class="d-flex justify-content-end">
+                                <button
+                                    class="btn btn-outline-primary"
+                                    type="button"
+                                    id="send_rsvp"
+                                >
+                                    Kirim
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </section>
+            <section id="weddingGift">
+                <div class="container">
+                    <div class="divi-title mb-4" data-aos="zoom-in">
+                        <div class="divi-title-header">Gifts</div>
+                        <div class="divi-title-body-white d-flex flex-row">
+                            <h1>Amplop</h1>
+                            <h2>Digital</h2>
+                        </div>
+                    </div>
+                    <span data-aos="zoom-in"><i class="bi bi-gift"></i></span>
+                    <p data-aos="fade-up">
+                        Bagi keluarga dan sahabat yang ingin mengirimkan hadiah,
+                        silahkan mengirimkannya melalui tautan berikut:
+                    </p>
+                    <div class="d-flex justify-content-evenly mt-3">
+                        <button
+                            class="btn btn-light btn-sm"
+                            type="button"
+                            data-bs-toggle="modal"
+                            data-bs-target="#giftModal"
+                        >
+                            <i class="bi bi-gift"></i>
+                            Kirim Hadiah
+                        </button>
+                        <button
+                            class="btn btn-light btn-sm"
+                            type="button"
+                            data-bs-toggle="modal"
+                            data-bs-target="#walletModal"
+                        >
+                            <i class="bi bi-wallet"></i>
+                            Transfer Bank
+                        </button>
+                    </div>
+                </div>
+            </section>
+            <section id="gallery">
+                <div class="container">
+                    <div class="divi-title" data-aos="zoom-in">
+                        <div class="divi-title-header">GALLERY</div>
+                        <div class="divi-title-body d-flex flex-row">
+                            <h1>Happy</h1>
+                            <h2>Moment</h2>
+                        </div>
+                    </div>
+                </div>
+                <div class="container">
+                    <div
+                        class="gallery-container mt-3"
+                        id="animated-thumbnails-gallery"
+                    >
+                        <a
+                            class="gallery-item"
+                            data-src="assets/img/gall-01.jpg"
+                            data-aos="fade-up"
+                        >
+                            <img
+                                class="img-responsive"
+                                src="assets/img/gall-01.jpg"
+                            />
+                        </a>
+                        <a
+                            class="gallery-item"
+                            data-src="assets/img/gall-02.jpg"
+                            data-aos="fade-up"
+                        >
+                            <img
+                                class="img-responsive"
+                                src="assets/img/gall-02.jpg"
+                            />
+                        </a>
+                        <a
+                            class="gallery-item"
+                            data-src="assets/img/gall-03.jpg"
+                            data-aos="fade-up"
+                        >
+                            <img
+                                class="img-responsive"
+                                src="assets/img/gall-03.jpg"
+                            />
+                        </a>
+                        <a
+                            class="gallery-item"
+                            data-src="assets/img/gall-04.jpg"
+                            data-aos="fade-up"
+                        >
+                            <img
+                                class="img-responsive"
+                                src="assets/img/gall-04.jpg"
+                            />
+                        </a>
+                        <a
+                            class="gallery-item"
+                            data-src="assets/img/gall-05.jpg"
+                            data-aos="fade-up"
+                        >
+                            <img
+                                class="img-responsive"
+                                src="assets/img/gall-05.jpg"
+                            />
+                        </a>
+                        <a
+                            class="gallery-item"
+                            data-src="assets/img/gall-06.jpg"
+                            data-aos="fade-up"
+                        >
+                            <img
+                                class="img-responsive"
+                                src="assets/img/gall-06.jpg"
+                            />
+                        </a>
+                        <a
+                            class="gallery-item"
+                            data-src="assets/img/gall-07.jpg"
+                            data-aos="fade-up"
+                        >
+                            <img
+                                class="img-responsive"
+                                src="assets/img/gall-07.jpg"
+                            />
+                        </a>
+                        <a
+                            class="gallery-item"
+                            data-src="assets/img/gall-08.jpg"
+                            data-aos="fade-up"
+                        >
+                            <img
+                                class="img-responsive"
+                                src="assets/img/gall-08.jpg"
+                            />
+                        </a>
+                        <a
+                            class="gallery-item"
+                            data-src="assets/img/gall-09.jpg"
+                            data-aos="fade-up"
+                        >
+                            <img
+                                class="img-responsive"
+                                src="assets/img/gall-09.jpg"
+                            />
+                        </a>
+                        <a
+                            class="gallery-item"
+                            data-src="assets/img/gall-10.jpg"
+                            data-aos="fade-up"
+                        >
+                            <img
+                                class="img-responsive"
+                                src="assets/img/gall-10.jpg"
+                            />
+                        </a>
+                    </div>
+                </div>
+            </section>
+            <section id="weddingWishes">
+                <div class="container">
+                    <div class="divi-title" data-aos="zoom-in">
+                        <div class="divi-title-header">WISHES</div>
+                        <div class="divi-title-body d-flex flex-row">
+                            <h1>Kirim</h1>
+                            <h2>Ucapan</h2>
+                        </div>
+                    </div>
+                    <p class="mb-3">Tulis pesan untuk kami…</p>
+                    <div class="card">
+                        <div class="card-body">
+                            <form
+                                class="mt-3"
+                                id="form-wishes"
+                                data-aos="zoom-in"
+                            >
+                                <div class="form-notif mb-3">
+                                    <input
+                                        type="text"
+                                        class="form-control"
+                                        id="nameWishes"
+                                        placeholder="Nama Kamu"
+                                    />
+                                </div>
+                                <div class="form-notif mb-3">
+                                    <textarea
+                                        class="form-control"
+                                        placeholder="Ucapan & Do'a"
+                                        id="wishes"
+                                        rows="4"
+                                    ></textarea>
+                                </div>
+                                <div class="d-flex justify-content-end">
+                                    <button
+                                        class="btn btn-outline-primary"
+                                        type="button"
+                                        id="send_wishes"
+                                    >
+                                        Kirim
+                                    </button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                    <div class="comment">
+                        <div class="list-group" id="show_wishes"></div>
+                    </div>
+                </div>
+            </section>
+            <section id="tankyou">
+                <div
+                    class="header-inner d-flex flex-column justify-content-center"
+                >
+                    <div class="container">
+                        <div class="header-title">
+                            <p data-aos="zoom-in">The Wedding of</p>
+                            <h1 data-aos="zoom-in">Irna & Jani</h1>
+                            <p data-aos="zoom-in">22.06.2024</p>
+                        </div>
+                        <p data-aos="fade-up">
+                            Merupakan suatu kehormatan dan kebahagiaan bagi kami
+                            apabila Bapak/Ibu/Saudara/i berkenan hadir untuk
+                            memberikan doa restu kepada kami. Atas kehadiran dan
+                            doa restunya, kami sampaikan terima kasih.
+                        </p>
+                    </div>
+                </div>
+                <div class="swiper defaultSwiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <img src="assets/img/header1.jpg" />
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="assets/img/header2.jpg" />
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="assets/img/header3.jpg" />
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <footer class="page-footer">
+                <div class="container d-flex flex-row justify-content-center">
+                    <p class="align-self-center mr-2">Made with ♥ by</p>
+                    <img
+                        src="https://rustiandi.github.io/favicon-assets/logo.png"
+                    />
+                </div>
+            </footer>
+        </section>
+        <a onclick="invitationAudio()" class="btn-volume">
+            <img
+                src="https://rustiandi.github.io/favicon-assets/disc.png"
+                width="100%"
+            />
+        </a>
+        <div
+            class="modal fade"
+            id="giftModal"
+            tabindex="-1"
+            aria-labelledby="giftModalLabel"
+            aria-hidden="true"
+        >
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <button
+                            type="button"
+                            class="btn-close text-light"
+                            data-bs-dismiss="modal"
+                            aria-label="Close"
+                        ></button>
+                    </div>
+                    <div class="modal-body">
+                        <h4>Alamat Penerima</h4>
+                        <div class="card">
+                            <div class="card-body">
+                                <h5>
+                                    Atas Nama Penerima
+                                    <br />
+                                    0896*******
+                                </h5>
+                                <p id="addressGift">
+                                    Jl. Nama Jalan Gg. Nama gang No. 34B
+                                    (155/87) RT. 02/09
+                                </p>
+                                <button
+                                    onclick="copyText('addressGift')"
+                                    class="btn btn-primary btn-sm mt-2"
+                                    type="button"
+                                >
+                                    <i class="bi bi-clipboard"></i>
+                                    Copy Address
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div
+            class="modal fade"
+            id="walletModal"
+            tabindex="-1"
+            aria-labelledby="walletModalLabel"
+            aria-hidden="true"
+        >
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <button
+                            type="button"
+                            class="btn-close text-light"
+                            data-bs-dismiss="modal"
+                            aria-label="Close"
+                        ></button>
+                    </div>
+                    <div class="modal-body">
+                        <h4>Nomor Rekening</h4>
+                        <div class="card mb-3">
+                            <div class="card-body">
+                                <div class="text-end">
+                                    <img src="assets/img/bca.png" />
+                                </div>
+                                <h5>Atas Nama Rekening</h5>
+                                <p id="bcaWallet1">8380****</p>
+                                <button
+                                    onclick="copyText('bcaWallet1')"
+                                    class="btn btn-primary btn-sm mt-2"
+                                    type="button"
+                                >
+                                    <i class="bi bi-clipboard"></i>
+                                    Copy Number
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <script
+            src="https://code.jquery.com/jquery-3.7.0.min.js"
+            integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g="
+            crossorigin="anonymous"
+        ></script>
+        <script
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-geWF76RCwLtnZ8qwWowPQNguL3RmwHVBC9FhGdlKrxdiJJigb/j/68SIy3Te4Bkz"
+            crossorigin="anonymous"
+        ></script>
+        <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/lightgallery@2.0.0-beta.3/lightgallery.umd.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/lightgallery@2.0.0-beta.3/plugins/zoom/lg-zoom.umd.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/justifiedGallery@3.8.1/dist/js/jquery.justifiedGallery.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/lightgallery@2.0.0-beta.3/plugins/thumbnail/lg-thumbnail.umd.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+        <script src="assets/js/jquery.arctext.js"></script>
+        <script src="assets/js/spinner.js"></script>
+        <script src="https://cdn.jsdelivr.net/gh/rustiandi/notification/js/notification.js"></script>
+        <script src="assets/js/main.js"></script>
+        <script>
+            var bride = "Irma & Jani";
+
+            var $textBride = $("#textBride").hide();
+            $textBride.show().arctext({
+                radius: 140,
+            });
+
+            var $textGroom = $("#textGroom").hide();
+            $textGroom.show().arctext({
+                radius: 140,
+            });
+
+            var defaultSwiper = new Swiper(".defaultSwiper", {
+                loop: true,
+                effect: "fade",
+                autoplay: {
+                    delay: 5000,
+                    disableOnInteraction: true,
+                },
+            });
+
+            var freemode = new Swiper(".freemodeSwiper", {
+                slidesPerView: 4,
+                spaceBetween: 10,
+                loop: true,
+                freeMode: true,
+                autoplay: {
+                    delay: 0,
+                    disableOnInteraction: false,
+                },
+                speed: 3000,
+            });
+
+            var slides = new Swiper(".slidesSwiper", {
+                loop: true,
+                autoplay: {
+                    delay: 0,
+                    reverseDirection: true,
+                    disableOnInteraction: true,
+                },
+                speed: 5000,
+            });
+        </script>
+
+        <script>
+            function startTheJourney() {
+                $(".top-cover").addClass("hide");
+                $("body").css("overflow", "visible");
+                invitationAudio();
+                setTimeout(function () {
+                    $(".top-cover").remove();
+                }, 3000);
+            }
+        </script>
+    </body>
+</html>
